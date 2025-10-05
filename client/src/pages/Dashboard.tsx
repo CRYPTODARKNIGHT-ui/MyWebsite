@@ -14,14 +14,14 @@ export default function Dashboard() {
   const mockAccounts = [
     {
       accountName: "Primary Checking",
-      accountNumber: "****1234",
-      balance: 5247.82,
+      accountNumber: "****0647",
+      balance: 350686.00,
       accountType: "checking" as const,
     },
     {
       accountName: "High Yield Savings",
-      accountNumber: "****5678",
-      balance: 12834.50,
+      accountNumber: "****7472",
+      balance: 720531.00, // ✅ updated from 12834.50 to 720,531.00
       accountType: "savings" as const,
     },
     {
